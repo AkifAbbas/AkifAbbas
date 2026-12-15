@@ -12,8 +12,8 @@ For a year and a half I worked in the UX team at Damen Shipyards, first as a stu
 
 | | Project | What it shows |
 | --- | --- | --- |
-| 01 | [**token-guard**](https://github.com/akif-abbas/token-guard) | Three-layer design tokens, a context file for AI agents, and a verifier that catches made-up tokens and raw colours before a person reviews the code. A public rebuild of the pattern from my Damen work. |
-| 02 | [**MyDamen-KnowledgeBase**](https://github.com/akif-abbas/MyDamen-KnowledgeBase) | A customer portal page taken from Figma to live front end in one Cursor session, deployed with GitHub Actions. The test case for my graduation thesis. [Live page](https://akif-abbas.github.io/MyDamen-KnowledgeBase/) |
+| 01 | [**token-guard**](https://github.com/AkifAbbas/token-guard) | Three-layer design tokens, a context file for AI agents, and a verifier that catches made-up tokens and raw colours before a person reviews the code. A public rebuild of the pattern from my Damen work. |
+| 02 | [**MyDamen-KnowledgeBase**](https://github.com/AkifAbbas/MyDamen-KnowledgeBase) | A customer portal page taken from Figma to live front end in one Cursor session, deployed with GitHub Actions. The test case for my graduation thesis. [Live page](https://akifabbas.github.io/MyDamen-KnowledgeBase/) |
 | 03 | [**akifabbas.com**](https://akifabbas.com) | My portfolio. A static multi-page site built like a music session, with light and dark modes in four languages. |
 
 ## How I use AI, and where I don't
