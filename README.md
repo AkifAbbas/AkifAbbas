@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img alt="Akif Abbas, UX and design systems designer. A music-session timeline with tracks for research, design, system and code." src="assets/banner-dark.svg" width="100%">
+  <img alt="Akif Abbas, UX and design systems designer. A music-session timeline with tracks for research, design, system and code." src="banner-dark.svg" width="100%">
 </picture>
 
 I'm a UX designer who finishes the job in code. I research the problem, design the screens and build the design system underneath, then carry it into HTML and CSS myself. Lately I also build the AI tooling that does part of that carrying, and the checks that tell you whether its output can be trusted.
